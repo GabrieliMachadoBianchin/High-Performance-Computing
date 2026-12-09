@@ -1,0 +1,45 @@
+#include <stdio.h>
+#include <math.h>
+#include <pthread.h>
+
+#define T 100000000UL
+#define W 4
+
+double GLOBAL_sum=0.0;
+pthread_mutex_t mutex=PTHREAD_MUTEX_INITIALIZER;
+
+void *aThread(void *arg)
+{
+ unsigned long tid=(unsigned long)arg;
+ unsigned long k;
+ double factor;
+ 
+ for (k=tid; k<T; k+=W) {
+     factor = (k % 2 == 0 ? 1.0 : -1.0);
+     pthread_mutex_lock(&mutex);
+     GLOBAL_sum += factor/(2*k+1);
+     pthread_mutex_unlock(&mutex);
+ }
+
+ pthread_exit(NULL);
+}
+
+int main()
+{
+ pthread_t threads[W];
+ unsigned long t;
+ double approxPI = 0.0;
+
+ for(t=0;t<W;t++)
+     pthread_create(&threads[t], NULL, aThread, (void *)t);
+
+ for(t=0; t<W; t++)
+     pthread_join(threads[t], NULL);
+
+ approxPI = 4.0*GLOBAL_sum;
+ printf("thread main: approx PI = %.20g\n", approxPI);
+ printf("thread main: \"true\" PI = %.20g\n", M_PI);
+ printf("thread main: abs error = %.20g\n", fabs(M_PI-approxPI));
+ 
+ pthread_exit(NULL); 
+}
