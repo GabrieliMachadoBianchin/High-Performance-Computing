@@ -1,0 +1,4 @@
+ficheiro: e_serial_opt_instr.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time       28.80609600   28.51940800   29.09378200
+F           0.99994970    0.99994721    0.99995088

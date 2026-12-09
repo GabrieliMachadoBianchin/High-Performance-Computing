@@ -1,0 +1,24 @@
+ficheiro: g2_par_2t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time       14.82250600   14.52237900   15.00929600
+ficheiro: g2_par_4t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        7.55762400    7.48258100    7.62348200
+ficheiro: g2_par_6t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        5.09636400    5.05137600    5.11230600
+ficheiro: g2_par_8t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        3.86594800    3.83402100    3.88059100
+ficheiro: g2_par_10t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        3.10169000    3.09224600    3.11999000
+ficheiro: g2_par_12t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        2.59152400    2.57681300    2.61624000
+ficheiro: g2_par_14t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        2.23798400    2.22678000    2.25387400
+ficheiro: g2_par_16t.csv  |  n = 31  |  B = 10000  |  seed = 42
+métrica        mediana            lb            ub
+time        1.96879100    1.96526300    1.97592700
